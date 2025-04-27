@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.agents/
+.codex/
+
+# Runtime output
+outputs/*
+!outputs/.gitkeep
+runs/
+logs/
+*.log
+
+# Model artifacts
+models/
+checkpoints/
+adapters/
+adapter_model.*
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Caches
+.cache/
+cache/
+cached/
+mlruns/
+wandb/
+
+# Notebooks
+.ipynb_checkpoints/
